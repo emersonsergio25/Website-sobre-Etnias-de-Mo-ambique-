@@ -1,0 +1,827 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    margin: 0px;   
+    overflow-x: hidden;
+}
+
+/* Responsividade Básica */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container, .content, .main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 10px;
+}
+
+header{
+    height: 600px;
+    background-image: url(../IMAGENS/Mulheres\ de\ Moçambique_.jfif);
+    background-position: center;
+    background-size: cover;
+}
+.principais-links {
+    list-style: none;
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.543);
+    background: transparent;
+}
+.links-li{
+    margin-top: 40px;
+    margin-left: 250px;
+    a{
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        transition: .6s;
+    }
+}
+.links-li a:hover{
+    color: rgb(1, 45, 46);
+    border-bottom: rgb(1, 45, 46) solid 2px;
+    font-size: 23px;   
+}
+.fundo-header{
+    background-color: #023334a7;
+    height: 100%;
+    width: 100%;
+}
+.div-info{
+    text-align: center;
+    color: white;
+    margin-top: 120px;
+    h1{
+        font-size: 50px;
+        margin-top: 20px;
+    }
+    p{
+        font-size: 25px;
+        color: #fff;
+        font-weight: bold;
+        span{
+            color: tomato;
+        }    
+    }
+    button{
+        padding: 10px;
+        background-color: #247678;
+        color: white;
+        font-weight: bold;
+        font-size: 20px;
+        border: none;
+        border-radius: 10px;
+        transition: .6s;
+    }
+}
+.div-info button:hover{
+    background-color: white;
+    color: #247678;
+    border: #247678 solid 2px;
+}
+.nav-sticky{
+    background-color: white;
+    box-shadow: rgba(0, 0, 0, 0.13) 10px 10px 10px;
+    height: 50px;
+    margin-top: 20px;
+    
+    margin-bottom: 100px;
+    z-index: 999;
+}
+.ul-sticky{
+    margin-left: 60px;
+}
+.ul-sticky li{
+    margin-top: -20px;
+    list-style: none;
+    a{
+        text-decoration: none;
+        margin-left: 70px;
+        color: #247678;
+        font-weight: bold;
+        transition: .6s;  
+    }
+    a.historia{
+        color: tomato;
+    }
+}
+.ul-sticky li a:hover{
+    color: tomato;
+    font-size: 20px;
+    border-bottom: tomato solid 2px;
+}
+.botao-voltar{
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    background-color: #247678;
+    position: sticky;
+    top: 480px;
+    left: 1150px;
+    transition: .6s;
+    z-index: 99;
+    cursor: pointer;
+    border: none;
+    a{
+        color: white;    
+    }
+}
+.botao-voltar:hover{
+    background-color: #24777894;
+}
+.primeira-info{
+    margin-left: 110px;
+    margin-bottom: 80px;
+    color: rgba(0, 0, 0, 0.641);
+    width: 1000px;
+    
+    div{
+        text-align: center;
+    }
+    p{
+        font-size: 18px;
+        text-align: justify;
+    }
+}
+.principal-div1{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+.aside-info{
+    height: 340px;
+    width: 460px;
+    box-shadow: rgba(0, 0, 0, 0.139) 5px 5px 5px 5px;
+    padding-right: 30px;
+    padding-left: 10px;
+    margin-top: -25px;
+    h2{
+        
+    }
+    p{
+        color: rgba(0, 0, 0, 0.641);
+        line-height: 25px;
+    }
+}
+.aside-foto{
+    width: 540px;
+    height: 400px;
+    background-image: url(../IMAGENS/1034719.jfif);
+    background-size: cover;
+    background-position: center;
+}
+
+.div-botoes{
+    position: absolute;
+    margin-top: 20px;
+    a{
+        padding: 20px;
+        font-weight: bold;
+        text-decoration: none;
+        color: tomato;
+        font-size: 18px;    
+    }
+}
+.lermais{
+    button{
+        padding: 15px;
+        font-weight: bold;
+        background-color: #247678;
+        color: white;
+        border: none;
+    }  
+}
+.principal-div2{
+    width: 100%;
+    height: 700px;
+    background-color: rgba(99, 96, 96, 0.116);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    div{
+        width: 70%;
+        height: 400px;
+        background-color: #fff;
+        padding: 20px;
+        
+
+        p{
+            font-size: 18px;
+            color: rgba(0, 0, 0, 0.641);
+            text-align: justify;
+            line-height: 35px;
+            border-top: solid 3px tomato;
+        }
+        
+    }
+
+}
+.paragrafo-magico{
+    background-color: #fff;
+    width: 500px;
+    height: 130px;
+    padding: 20px;
+    
+    margin-left: 350px;
+    margin-top: -190px;
+    z-index: 1;
+    p{
+        line-height: 30px;
+        color: rgba(0, 0, 0, 0.641);
+    }
+}
+
+footer{
+    background-color: #0f5556;
+    color: white;
+    height: 400px;
+    
+    p{
+        text-align: center;
+        margin-top: 30px;
+        font-style: italic;
+    }
+}
+.principal-div-footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+.links-etnias-footer{
+    margin-right: 30px;
+    
+    li{
+        list-style: none;
+        margin-top: 20px;
+
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        transition: .6s;
+    }
+}
+.links-etnias-footer a:hover{
+    color: bisque;
+    font-size: 20px;
+}
+.div-contacto{
+    h2{
+        margin-left: 30px;
+    }
+    li{
+        list-style: none;
+        margin-top: 20px;
+        
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        font-size: 25px;
+        font-weight: bold;
+        margin-left: 10px;
+        transition: .6s;
+    }
+}
+.div-contacto a:hover{
+    color: bisque;
+    padding: 10px;
+}
+form{
+    text-align: center;
+    margin-left: 30px;
+    button{
+        background-color: tomato;
+        padding: 10px;
+        color: white;
+        border: none;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 10px;
+        width: 300px;
+        cursor: pointer;
+        transition: .6s;     
+    }
+    textarea{
+        border: none;
+        width: 300px;
+        height: 50px;
+        background-color: rgba(240, 255, 255, 0.719);
+        padding-left: 10px;
+        padding-top: 40px;
+        transition: .6s;
+    }
+}
+form textarea:hover{
+    width: 320px;
+    background-color: white;
+}
+form button:hover{
+    background-color: rgb(239, 47, 13);
+}
+.input{
+    border: none;
+    width: 300px;
+    height: 40px;
+    background-color: rgba(240, 255, 255, 0.719);
+    padding-left: 10px;
+    transition: .6s;
+}
+.input:hover{
+    width: 320px;
+    background-color: white;
+}
+a.historia{
+    color: tomato;
+}
+
+/* ========== MEDIA QUERIES PARA RESPONSIVIDADE ========== */
+
+/* Tablets (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .links-li {
+        margin-left: 150px;
+    }
+    
+    .div-info {
+        margin-top: 100px;
+        
+        h1 {
+            font-size: 40px;
+        }
+        
+        p {
+            font-size: 22px;
+        }
+    }
+    
+    .primeira-info {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .principal-div1 {
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 80px;
+    }
+    
+    .aside-info {
+        width: 90%;
+        max-width: 500px;
+        height: auto;
+        margin-top: 0;
+        margin-bottom: 30px;
+        order: 2;
+    }
+    
+    .aside-foto {
+        width: 90%;
+        max-width: 500px;
+        height: 300px;
+        order: 1;
+        margin-bottom: 20px;
+    }
+    
+    .principal-div2 {
+        height: auto;
+        padding: 60px 0;
+        
+        div {
+            width: 90%;
+            height: auto;
+            min-height: 300px;
+        }
+    }
+    
+    .paragrafo-magico {
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: -100px;
+        height: auto;
+        min-height: 130px;
+    }
+    
+    .ul-sticky {
+        margin-left: 30px;
+    }
+    
+    .ul-sticky li a {
+        margin-left: 40px;
+    }
+    
+    .botao-voltar {
+        left: 85%;
+        font-size: 35px;
+    }
+}
+
+/* Tablets Pequenos e Celulares Grandes (576px - 768px) */
+@media screen and (max-width: 768px) {
+    .principais-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+    }
+    
+    .links-li {
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+        a {
+            font-size: 18px;
+        }
+    }
+    
+    header {
+        height: 500px;
+    }
+    
+    .div-info {
+        margin-top: 80px;
+        
+        h1 {
+            font-size: 35px;
+        }
+        
+        p {
+            font-size: 20px;
+            padding: 0 20px;
+        }
+        
+        button {
+            font-size: 18px;
+            padding: 15px 25px;
+        }
+    }
+    
+    .nav-sticky {
+        height: auto;
+        padding: 10px 0;
+        margin-bottom: 80px;
+    }
+    
+    .ul-sticky {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-left: 0;
+        padding: 0;
+    }
+    
+    .ul-sticky li {
+        margin-top: 0;
+        margin-bottom: 10px;
+        
+        a {
+            margin-left: 20px;
+            margin-right: 20px;
+            font-size: 16px;
+        }
+    }
+    
+    .primeira-info {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 60px;
+        
+        p {
+            font-size: 16px;
+            line-height: 22px;
+        }
+    }
+    
+    .aside-info {
+        padding: 20px;
+        
+        p {
+            font-size: 16px;
+            line-height: 22px;
+        }
+    }
+    
+    .principal-div2 {
+        padding: 40px 0;
+        
+        div p {
+            font-size: 16px;
+            line-height: 28px;
+        }
+    }
+    
+    .paragrafo-magico {
+        width: 90%;
+        margin-top: -80px;
+        
+        p {
+            font-size: 16px;
+            line-height: 24px;
+        }
+    }
+    
+    .div-botoes {
+        position: relative;
+        margin-top: 20px;
+        text-align: center;
+        
+        a {
+            padding: 15px;
+            font-size: 16px;
+        }
+    }
+    
+    .lermais button {
+        padding: 12px 20px;
+        font-size: 16px;
+    }
+    
+    .botao-voltar {
+        left: 80%;
+        font-size: 30px;
+        top: 400px;
+    }
+    
+    footer {
+        height: auto;
+        padding: 30px 0;
+    }
+    
+    .principal-div-footer {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 20px;
+    }
+    
+    .links-etnias-footer, .div-contacto {
+        margin-right: 0;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    .div-contacto h2 {
+        margin-left: 0;
+    }
+    
+    form {
+        margin-left: 0;
+    }
+}
+
+/* Celulares (até 576px) */
+@media screen and (max-width: 576px) {
+    .links-li {
+        margin-left: 10px;
+        margin-right: 10px;
+        
+        a {
+            font-size: 16px;
+            margin-left: 5px;
+        }
+    }
+    
+    header {
+        height: 400px;
+    }
+    
+    .div-info {
+        margin-top: 60px;
+        
+        h1 {
+            font-size: 28px;
+            margin-top: 10px;
+        }
+        
+        p {
+            font-size: 18px;
+            padding: 0 15px;
+        }
+        
+        button {
+            font-size: 16px;
+            padding: 12px 20px;
+        }
+    }
+    
+    .ul-sticky li a {
+        margin-left: 15px;
+        margin-right: 15px;
+        font-size: 14px;
+    }
+    
+    .primeira-info {
+        margin-bottom: 40px;
+        
+        p {
+            font-size: 15px;
+            line-height: 20px;
+        }
+    }
+    
+    .aside-info {
+        width: 95%;
+        padding: 15px;
+        
+        p {
+            font-size: 15px;
+            line-height: 20px;
+        }
+    }
+    
+    .aside-foto {
+        width: 95%;
+        height: 250px;
+    }
+    
+    .principal-div2 {
+        padding: 30px 0;
+        height: auto;
+        
+        div {
+            width: 95%;
+            padding: 15px;
+            
+            p {
+                font-size: 15px;
+                line-height: 24px;
+            }
+        }
+    }
+    
+    .paragrafo-magico {
+        width: 95%;
+        margin-top: -60px;
+        padding: 15px;
+        
+        p {
+            font-size: 15px;
+            line-height: 20px;
+        }
+    }
+    
+    .div-botoes a {
+        padding: 12px;
+        font-size: 14px;
+        display: block;
+        margin-bottom: 10px;
+    }
+    
+    .lermais button {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    
+    .botao-voltar {
+        left: 75%;
+        font-size: 25px;
+        top: 350px;
+        padding: 10px 15px;
+    }
+    
+    footer {
+        padding: 20px 0;
+    }
+    
+    .div-contacto a {
+        font-size: 20px;
+    }
+    
+    form button, .input, textarea {
+        width: 90%;
+        max-width: 280px;
+        font-size: 16px;
+    }
+    
+    form textarea:hover, .input:hover {
+        width: 95%;
+        max-width: 300px;
+    }
+}
+
+/* Ajustes para telas muito pequenas (até 360px) */
+@media screen and (max-width: 360px) {
+    .links-li a {
+        font-size: 14px;
+    }
+    
+    .div-info {
+        h1 {
+            font-size: 24px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+        
+        button {
+            font-size: 14px;
+            padding: 10px 15px;
+        }
+    }
+    
+    .ul-sticky li a {
+        font-size: 12px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+    
+    .primeira-info p {
+        font-size: 14px;
+    }
+    
+    .aside-info p {
+        font-size: 14px;
+    }
+    
+    .principal-div2 div p {
+        font-size: 14px;
+        line-height: 22px;
+    }
+    
+    .paragrafo-magico p {
+        font-size: 14px;
+    }
+    
+    .botao-voltar {
+        left: 70%;
+        font-size: 20px;
+        top: 300px;
+    }
+    
+    .div-contacto a {
+        font-size: 18px;
+    }
+    
+    form button, .input, textarea {
+        font-size: 14px;
+    }
+}
+
+/* Ajustes para orientação landscape em celulares */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    header {
+        height: 300px;
+    }
+    
+    .div-info {
+        margin-top: 40px;
+        
+        h1 {
+            font-size: 24px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+    }
+    
+    .principal-div2 {
+        height: auto;
+        padding: 40px 0;
+    }
+    
+    .botao-voltar {
+        top: 250px;
+    }
+    
+    .aside-foto {
+        height: 200px;
+    }
+}
+
+/* Melhorias para acessibilidade em mobile */
+@media screen and (max-width: 768px) {
+    /* Garantir que elementos sejam tocáveis */
+    .links-li a, 
+    .ul-sticky li a, 
+    .div-info button, 
+    .lermais button,
+    form button {
+        min-height: 44px;
+        min-width: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    /* Melhorar espaçamento para touch */
+    .principais-links,
+    .ul-sticky {
+        gap: 10px;
+    }
+}
+
+/* Prevenir zoom em inputs em iOS */
+@media screen and (max-width: 768px) {
+    input, select, textarea {
+        font-size: 16px; /* Previne zoom no iOS */
+    }
+}

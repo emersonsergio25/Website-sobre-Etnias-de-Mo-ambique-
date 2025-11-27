@@ -1,0 +1,1316 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    margin: 0px;  
+    overflow-x: hidden;
+}
+
+/* Responsividade Básica */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container, .content, .main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 10px;
+}
+
+.principais-links {
+    list-style: none;
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.543);
+    background-color: #0f5556;
+    margin-top: -20px;
+    margin-bottom: 0px;
+    position: fixed;
+    width: 100%; 
+    z-index: 999;
+}
+.links-li{
+    margin-top: 40px;
+    margin-left: 250px; 
+    a{
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        transition: .6s;
+    }
+    a.grupo{
+        color: tomato;
+    }
+}
+
+.links-li a:hover{
+    color: rgb(1, 45, 46);
+    border-bottom: rgb(1, 45, 46) solid 2px;
+    font-size: 23px;   
+}
+header{
+    height: 510px;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.26);
+}
+.div-principal-header{
+    display: flex;
+    justify-content: center;   
+}
+.section-header-info{
+    margin-top: 150px;
+    margin-right: 120px;
+    h3{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 25px;
+    }
+    h1{
+        color: #458788;
+        font-size: 40px;
+    }
+    a{
+        font-size: 35px;
+        color: tomato;
+        margin-left: 10px;
+    }
+    p{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 25px;
+    }
+}
+.aside-header-foto{
+    height: 510px;
+    width: 40%;
+    background-image: url(../IMAGENS/Mozambican_woman_so_pretty_-removebg-preview.png);
+    background-size: cover;
+    background-position: center;
+}
+.div-rubrica{
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 70px;
+    
+    button{
+        width: 550px;
+        height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+        background-color: white;
+        color: #458788;
+        margin-top: -40px;
+        padding: 30px;
+        padding-top: 40px;
+        padding-bottom: 50px;
+        border-radius: 50px;
+        border: solid #458788 0.5px;
+        box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.26);
+    } 
+}
+
+.slider{
+    margin: 0 auto;
+    width: 400px;
+    height: 300px;
+    overflow: hidden;
+}
+.slides{
+    width: 400%;
+    height: 300px;
+    display: flex;
+    
+}
+.slides input{
+    display: none;
+}
+.slide{
+    width: 25%;
+    img{
+        width: 400px;
+    }
+}
+.navegacao-manual{  
+    position: absolute;
+    width: 400px;
+    margin-top: -40px;
+    display: flex;
+    justify-content: center;
+}
+.manual-btn{ 
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+    transition: 2s;
+    margin-left: 30px;
+}
+.manual-btn:hover{
+    background-color: #fff;
+}
+#radio1:checked ~ .first{
+    margin-left: 0;
+    transition: 1s;
+}
+#radio2:checked ~ .first{
+    margin-left: -25%;
+    transition: 1s;
+}
+#radio3:checked ~ .first{
+    margin-left: -50%;
+    transition: 1s;
+}
+#radio4:checked ~ .first{
+    margin-left: -75%;
+    transition: 1s;
+}
+.navegacao-auto div{
+    border: solid 2px #0f5556;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 1s;
+}
+.navegacao-auto{
+    position: absolute;
+    width: 400px;
+    margin-top: 260px;
+    display: flex;
+    justify-content: center;
+}
+#auto{
+    margin-left: 30px;
+}
+#radio1:checked ~ .navegacao-auto .auto-btn1{
+    background-color: white;
+    transition: 1s;
+    
+}
+#radio2:checked ~ .navegacao-auto .auto-btn2{
+    background-color: white;
+    
+}
+#radio3:checked ~ .navegacao-auto .auto-btn3{
+    background-color: white;
+    
+}
+#radio4:checked ~ .navegacao-auto .auto-btn4{
+    background-color: white;
+   
+}
+
+.slider-principal-div{
+    display: flex;
+    justify-content: center;
+    margin-right: 60px;
+    margin-bottom: -60px;
+}
+.primeira-info{
+    width: 700px;
+    text-align: justify;
+    margin-top: -30px;
+    h2{
+        font-size: 30px;
+        color: #0f5556;
+
+    }
+    h3{
+        color: tomato;
+        font-size: 20px;
+    }
+    p{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 20px;
+    }
+}
+section.lista{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+.ul-principal{
+    list-style: none;
+    width: 350px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.055);
+    display: flex;
+    margin-right: 10px;
+    
+    li{
+        display: inline-block;
+        position: relative;
+    }
+}
+ul.Drodown li{
+    display: block;
+}
+.ul-principal li a{
+    display: block;
+    padding: 20px 25px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    color: #458788;
+    transition: 1s;
+}
+.principal-link1{
+    font-size: 20px;
+    padding-bottom: 25px;
+}
+ul.Dropdown{
+    width: 1200px;
+    position: absolute;
+    z-index: 999;
+    display: none;
+    background: rgba(251, 249, 249, 0.975) ;
+    padding: auto;
+    font-weight: bold;
+}
+.ul-principal li a:hover{
+    color: tomato;
+    border-bottom: tomato solid 3px;
+}
+.ul-principal li:hover ul.Dropdown{
+    display: block;
+    margin-left: -480px;
+}
+.ver-mais{
+    width: 450px;
+    border: #458788 solid 1px;
+    border-radius: 20px;
+    height: 45px;
+    background-color: aliceblue;
+    color: #458788;
+    font-weight: bold;
+}
+.etnia-regiao{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    span{
+        color: #0f5556;
+        margin-bottom: -20px;   
+    }
+    p{
+      color: tomato;
+      margin-bottom: -20px;
+        
+    }
+    h3{
+        font-size: 30px;
+        color: #458788;
+        margin-bottom: 10px;
+        span{
+            color: tomato;
+        }
+
+    }
+}
+
+.principal-ul{
+    list-style: none;
+    margin-top: 20px;
+    width: 700px;
+    background: rgba(0, 0, 0, 0.055);
+    display: flex;
+    justify-content: space-evenly;
+    li{
+        display: inline-block;
+        position: relative;  
+    }
+}
+.principal-ul li a{
+   
+    display: block;
+    padding: 20px 25px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    color: #458788;
+    transition: 1s;
+}
+ul.dropdown li{
+    display: block;
+}
+ul.drodown1 li{
+    display: block;
+}
+
+ul.dropdown{
+    width: 100%;
+    margin-right: 160px;
+    position: absolute;
+    z-index: 999;
+    display: none;
+    background: rgba(251, 249, 249, 0.975) ;
+    padding: auto;
+    font-weight: bold;
+}
+ul.dropdown1{
+    width: 250%;
+    margin-right: 100px;
+    position: absolute;
+    z-index: 999;
+    display: none;
+    background: rgba(251, 249, 249, 0.975) ;
+    padding: auto;
+    font-weight: bold;
+}
+
+.principal-ul li a:hover{
+    color: tomato;
+    border-bottom: tomato solid 3px;
+}
+.principal-ul li:hover ul.dropdown{
+    display: block;
+}
+.principal-ul li:hover ul.dropdown1{
+    display: block;
+}
+.segunda-info{
+    margin-left: 130px;
+    text-align: justify;
+    width: 1000px;
+    color: rgba(0, 0, 0, 0.607);
+    font-size: 18px;
+    margin-bottom: 100px;
+}
+.botao-voltar{
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    background-color: #247678;
+    margin-bottom: 30px;
+    position: sticky;
+    top: 480px;
+    left: 1150px;
+    transition: .6s;
+    z-index: 999;
+    cursor: pointer;
+    border: none;
+    a{
+        color: white;    
+    }
+}
+.botao-voltar:hover{
+    background-color: #24777894;
+
+}
+.bitonga-chope{
+    width: 100%;
+    height: 550px;
+    background: #0f5556;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 110px;
+}
+.bitonga-chope-info{
+    width: 400px;
+    height: 420px;
+    margin-right: 100px;
+    margin-top: 50px;
+    text-align: justify;
+    border-bottom: 10px solid tomato ;
+    h2{
+        color: tomato;
+        font-size: 30px;
+    }
+    p{
+        font-size: 18px;
+        color: white;
+        margin-bottom: 10px;   
+    }
+}
+.bitonga-chope-img{  
+    width: 600px;
+    height: 600px;
+    margin-top: 20px;   
+}
+    .slider2{
+        margin: 0 auto;
+        width: 600px;
+        height: 600px;
+        overflow: hidden;
+    }
+    .slides2{
+        width: 300%;
+        height: 600px;
+        display: flex;   
+    }
+    .slides2 input{
+        display: none;
+    }
+    .slide2{
+        width: 40%;
+        img{
+            width: 550px;
+        }
+    }
+    .navegacao-manual2{  
+        position: absolute;
+        width: 400px;
+        margin-top: -150px;
+        display: flex;
+        justify-content: center;
+    }
+    .manual-btn2{ 
+        border: 2px solid white;
+        border-radius: 10px;
+        padding: 5px;
+        cursor: pointer;
+        transition: 2s;
+        margin-left: 30px;
+    }
+    .manual-btn2:hover{
+        background-color: #fff;
+    }
+    #newradio1:checked ~ .first2{
+        margin-left: 0;
+        transition: 1s;
+    }
+    #newradio2:checked ~ .first2{
+        margin-left: -40%;
+        transition: 1s;
+    }
+    #newradio3:checked ~ .first2{
+        margin-left: -80%;
+        transition: 1s;
+    }
+    .navegacao-auto2 div{
+        border: solid 2px #0f5556;
+        padding: 5px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 1s;
+    }
+    .navegacao-auto2, .navegacao-manual2{
+        margin-left: 60px;
+    }
+    .navegacao-auto2{
+        position: absolute;
+        width: 400px;
+        margin-top: 450px;
+        display: flex;
+        justify-content: center;
+    }
+    #newauto{
+        margin-left: 30px;
+    }
+    #newradio1:checked ~ .navegacao-auto2 .auto-btn11{
+        background-color: white;
+        transition: 1s;
+        
+    }
+    #newradio2:checked ~ .navegacao-auto2 .auto-btn22{
+        background-color: white;
+        
+    }
+    #newradio3:checked ~ .navegacao-auto2 .auto-btn33{
+        background-color: white;  
+    }
+    .tsongas{
+        width: 700px;
+        text-align: center;
+        margin-left: 280px;
+        margin-bottom: 100px;
+        h3{
+            text-align: center;
+            font-size: 25px;
+            color: rgba(0, 0, 0, 0.607);
+        }
+        p{
+            color: rgba(0, 0, 0, 0.607);
+            font-size: 20px;
+            text-align: justify;
+        }
+    }
+.lista-etnias{
+    display: flex;
+    justify-content: center;
+
+    section{
+        width: 350px;
+        height: 550px;
+       box-shadow: rgba(0, 0, 0, 0.089) 5px 5px 5px 5px;
+    }
+}
+.section-lista1{
+    article{
+        background-image: url(../IMAGENS/rongas_7018-1024x683.jpg);
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 50%;
+    }
+    aside{
+        padding: 10px;
+       
+    }
+    span{
+        margin-left: 20%;
+        color: rgba(0, 0, 0, 0.212);
+    }
+    h4{
+        font-size: 20px;
+        color: #247678;
+        text-align: center;
+        margin-bottom: -10px;
+        margin-top: 10px;
+    }
+    p{
+        text-align: justify;
+        color: rgba(0, 0, 0, 0.607);
+    }
+    a{
+        color: tomato;
+
+    }
+    a:hover{
+        color: rgb(225, 39, 6);
+    }
+}
+.section-lista2{
+    margin-left: 20px;
+    margin-right: 20px;
+
+    article{
+        background-image: url(../IMAGENS/changana_traditional_clothing_04.jpg);
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 50%;  
+    }
+    aside{
+        padding: 10px;
+       
+    }
+    span{
+        margin-left: 20%;
+        color: rgba(0, 0, 0, 0.212);
+    }
+    h4{
+        font-size: 20px;
+        color: #247678;
+        text-align: center;
+        margin-bottom: -10px;
+        margin-top: 10px;
+    }
+    p{
+        text-align: justify;
+        color: rgba(0, 0, 0, 0.607);
+    }
+    a{
+        color: tomato;
+
+    }
+    a:hover{
+        color: rgb(225, 39, 6);
+    }
+}
+.section-lista3{
+    
+    article{
+        background-image: url(../IMAGENS/Tswa_7251-1024x683.jpg);
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 50%;
+    }
+    aside{
+        padding: 15px;
+       
+    }
+    span{
+        margin-left: 20%;
+        color: rgba(0, 0, 0, 0.212);
+    }
+    h4{
+        font-size: 20px;
+        color: #247678;
+        text-align: center;
+        margin-bottom: -10px;
+        margin-top: 10px;
+    }
+    p{
+        text-align: justify;
+        color: rgba(0, 0, 0, 0.607);
+    }
+    a{
+        color: tomato;
+
+    }
+    a:hover{
+        color: rgb(225, 39, 6);
+    }
+}
+
+.div-makonde{
+    display: flex;
+    justify-content: center;
+    margin-right: 60px;
+    margin-top: 100px;
+}
+.makonde-img{
+    width: 400px;
+    height: 300px;
+    background-image: url(../IMAGENS/mulher_makonde_grupos-etnicos-de-mocambique.webp);
+    background-position: center;
+    background-size: cover;
+    
+}
+.makonde-info{
+    width: 700px;
+    text-align: justify;
+    margin-left: 30px;
+    
+    h3{
+        color: #247678;
+        font-size: 20px;
+    }
+    p{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 20px;
+    }
+}
+.div-yaos{
+    display: flex;
+    justify-content: center;
+    margin-right: 60px;
+    margin-top: 100px;
+}
+.yaos-img{
+    width: 400px;
+    height: 300px;
+    background-image: url(../IMAGENS/Yaos.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.yaos-info{
+    width: 700px;
+    text-align: justify;
+    
+    h3{
+        color: #247678;
+        font-size: 20px;
+        text-align: center;
+    }
+    p{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 20px;
+    }
+}
+.ultimo-grupo{
+    width: 100%;
+    height: 790px;
+    background: rgba(0, 0, 0, 0.055);
+    padding-top: 30px;
+    margin-top: 100px;
+    margin-bottom: -170px;
+}
+.foto-titulo1{
+    background-color: white;
+    height: 200px;
+    width: 1000px;
+    padding: 20px;
+    margin-left: 10%;
+    div{
+        display: flex;
+        margin-bottom: -20px;
+    }
+    img{
+        border-radius: 400px;
+        width: 80px;
+        height: 80px;
+        margin-top: 10px;
+        
+    }
+    h3{
+        margin-left: 30px;
+        color: #247678;
+        font-size: 25px;
+        
+        span{
+            color: rgba(0, 0, 0, 0.607);
+            font-size: 12px;
+            font-weight: bolder;
+
+        }
+    }
+    p{
+        color: rgba(0, 0, 0, 0.607);
+        font-size: 18px;
+        text-align: justify;
+    }
+}
+    .foto-titulo2{
+        background-color: white;
+        height: 200px;
+        width: 1000px;
+        padding: 20px;
+        margin-left: 10%;
+        margin-top: 15px;
+        div{
+            display: flex;
+            margin-bottom: -20px;
+        }
+        img{
+            border-radius: 400px;
+            width: 80px;
+            height: 80px;
+            margin-top: 10px;
+            
+        }
+        h3{
+            margin-left: 30px;
+            color: #247678;
+            font-size: 25px;
+            
+            span{
+                color: rgba(0, 0, 0, 0.607);
+                font-size: 12px;
+                font-weight: bolder;
+    
+            }
+        }
+        p{
+            color: rgba(0, 0, 0, 0.607);
+            font-size: 18px;
+            text-align: justify;
+        }
+
+}
+    .foto-titulo3{
+        background-color: white;
+        height: 200px;
+        width: 1000px;
+        padding: 20px;
+        margin-left: 10%;
+        margin-top: 15px;
+        div{
+            display: flex;
+            margin-bottom: -20px;
+        }
+        img{
+            border-radius: 400px;
+            width: 80px;
+            height: 80px;
+            margin-top: 10px;
+            
+        }
+        h3{
+            margin-left: 30px;
+            color: #247678;
+            font-size: 25px;
+            
+            span{
+                color: rgba(0, 0, 0, 0.607);
+                font-size: 12px;
+                font-weight: bolder;
+    
+            }
+        }
+        p{
+            color: rgba(0, 0, 0, 0.607);
+            font-size: 18px;
+            text-align: justify;
+        }
+
+}
+footer{
+    background-color: #0f5556;
+    color: white;
+    height: 400px;
+    
+    p{
+        text-align: center;
+        margin-top: 30px;
+        font-style: italic;
+    }
+}
+.principal-div-footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 325px;
+    clear: both;
+}
+.links-etnias-footer{
+    margin-right: 30px;
+    
+    li{
+        list-style: none;
+        margin-top: 20px;
+
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        transition: .6s;
+    }
+}
+.links-etnias-footer a:hover{
+    color: bisque;
+    font-size: 20px;
+}
+.div-contacto{
+    h2{
+        margin-left: 30px;
+    }
+    li{
+        list-style: none;
+        margin-top: 20px;
+        
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        font-size: 25px;
+        font-weight: bold;
+        margin-left: 10px;
+        transition: .6s;
+    }
+}
+.div-contacto a:hover{
+    color: bisque;
+    padding: 10px;
+}
+form{
+    text-align: center;
+    margin-left: 30px;
+    button{
+        background-color: tomato;
+        padding: 10px;
+        color: white;
+        border: none;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 10px;
+        width: 300px;
+        cursor: pointer;
+        transition: .6s;     
+    }
+    textarea{
+        border: none;
+        width: 300px;
+        height: 50px;
+        background-color: rgba(240, 255, 255, 0.719);
+        padding-left: 10px;
+        padding-top: 40px;
+        transition: .6s;
+    }
+}
+form textarea:hover{
+    width: 320px;
+    background-color: white;
+}
+form button:hover{
+    background-color: rgb(239, 47, 13);
+}
+.input{
+    border: none;
+    width: 300px;
+    height: 40px;
+    background-color: rgba(240, 255, 255, 0.719);
+    padding-left: 10px;
+    transition: .6s;
+}
+.input:hover{
+    width: 320px;
+    background-color: white;
+}
+.grupo{
+    color: tomato;
+    a{
+        color: tomato;
+    }
+}
+
+/* ========== MEDIA QUERIES PARA RESPONSIVIDADE ========== */
+
+/* Tablets (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .links-li {
+        margin-left: 150px;
+    }
+    
+    .section-header-info {
+        margin-right: 60px;
+        margin-top: 120px;
+        
+        h1 {
+            font-size: 35px;
+        }
+        
+        p {
+            font-size: 22px;
+        }
+    }
+    
+    .div-rubrica button {
+        width: 450px;
+        font-size: 18px;
+    }
+    
+    .slider-principal-div {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+    }
+    
+    .primeira-info {
+        width: 90%;
+        margin-bottom: 40px;
+    }
+    
+    .slider {
+        width: 90%;
+        max-width: 400px;
+    }
+    
+    .segunda-info {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .bitonga-chope {
+        flex-direction: column;
+        height: auto;
+        padding: 40px 0;
+    }
+    
+    .bitonga-chope-info {
+        width: 90%;
+        margin-right: 0;
+        margin-bottom: 40px;
+    }
+    
+    .slider2 {
+        width: 90%;
+        max-width: 500px;
+    }
+    
+    .tsongas {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .lista-etnias {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .section-lista1, .section-lista2, .section-lista3 {
+        width: 90%;
+        margin-bottom: 30px;
+        margin-left: 0;
+        margin-right: 0;
+    }
+    
+    .div-makonde, .div-yaos {
+        flex-direction: column;
+        align-items: center;
+        margin-right: 0;
+    }
+    
+    .makonde-info, .yaos-info {
+        width: 90%;
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    
+    .makonde-img, .yaos-img {
+        width: 90%;
+        max-width: 400px;
+    }
+    
+    .foto-titulo1, .foto-titulo2, .foto-titulo3 {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .botao-voltar {
+        left: 85%;
+        font-size: 30px;
+    }
+}
+
+/* Tablets Pequenos e Celulares Grandes (576px - 768px) */
+@media screen and (max-width: 768px) {
+    .principais-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+    }
+    
+    .links-li {
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+        a {
+            font-size: 18px;
+        }
+    }
+    
+    header {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    
+    .div-principal-header {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    
+    .section-header-info {
+        margin-right: 0;
+        margin-top: 50px;
+        text-align: center;
+        width: 90%;
+        
+        h1 {
+            font-size: 30px;
+        }
+        
+        h3, p {
+            font-size: 20px;
+        }
+    }
+    
+    .aside-header-foto {
+        width: 100%;
+        height: 300px;
+        margin-top: 80px;
+    }
+    
+    .div-rubrica button {
+        width: 90%;
+        max-width: 350px;
+        font-size: 16px;
+        padding: 20px;
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+    
+    .principal-ul {
+        width: 90%;
+        flex-wrap: wrap;
+    }
+    
+    .navegacao-manual, .navegacao-auto {
+        width: 100%;
+    }
+    
+    .navegacao-manual2, .navegacao-auto2 {
+        margin-left: 0;
+        width: 100%;
+    }
+    
+    .principal-div-footer {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 200px;
+    }
+    
+    .links-etnias-footer, .div-contacto {
+        margin-right: 0;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    form {
+        margin-left: 0;
+    }
+    
+    .botao-voltar {
+        left: 80%;
+        font-size: 25px;
+        top: 400px;
+    }
+}
+
+/* Celulares (até 576px) */
+@media screen and (max-width: 576px) {
+    .links-li {
+        margin-left: 10px;
+        margin-right: 10px;
+        
+        a {
+            font-size: 16px;
+            margin-left: 5px;
+        }
+    }
+    
+    .section-header-info {
+        h1 {
+            font-size: 25px;
+        }
+        
+        h3, p {
+            font-size: 18px;
+        }
+        
+        a {
+            font-size: 25px;
+        }
+    }
+    
+    .div-rubrica button {
+        font-size: 14px;
+        height: 40px;
+        padding: 15px;
+        padding-top: 25px;
+        padding-bottom: 35px;
+    }
+    
+    .slider, .slider2 {
+        width: 95%;
+    }
+    
+    .slide img {
+        width: 100%;
+    }
+    
+    .slide2 img {
+        width: 100%;
+    }
+    
+    .manual-btn, .manual-btn2 {
+        padding: 3px;
+        margin-left: 15px;
+    }
+    
+    .navegacao-auto {
+        margin-top: 200px;
+    }
+    
+    .navegacao-auto2 {
+        margin-top: 350px;
+    }
+    
+    .primeira-info, .segunda-info {
+        h2 {
+            font-size: 24px;
+        }
+        
+        h3 {
+            font-size: 18px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+    }
+    
+    .ver-mais {
+        width: 90%;
+        font-size: 14px;
+    }
+    
+    .bitonga-chope-info {
+        h2 {
+            font-size: 24px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+    }
+    
+    .tsongas {
+        h3 {
+            font-size: 22px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+    }
+    
+    .section-lista1, .section-lista2, .section-lista3 {
+        h4 {
+            font-size: 18px;
+        }
+        
+        p {
+            font-size: 14px;
+        }
+    }
+    
+    .makonde-info, .yaos-info {
+        h3 {
+            font-size: 18px;
+        }
+        
+        p {
+            font-size: 16px;
+        }
+    }
+    
+    .foto-titulo1, .foto-titulo2, .foto-titulo3 {
+        h3 {
+            font-size: 20px;
+        }
+        
+        p {
+            font-size: 14px;
+        }
+    }
+    
+    .botao-voltar {
+        left: 75%;
+        font-size: 20px;
+        top: 350px;
+    }
+    
+    footer {
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    .principal-div-footer {
+        margin-top: 50px;
+    }
+    
+    .div-contacto a {
+        font-size: 20px;
+    }
+    
+    form button, .input, textarea {
+        width: 90%;
+        max-width: 280px;
+    }
+    
+    form textarea:hover, .input:hover {
+        width: 95%;
+        max-width: 300px;
+    }
+}
+
+/* Ajustes para telas muito pequenas (até 360px) */
+@media screen and (max-width: 360px) {
+    .links-li a {
+        font-size: 14px;
+    }
+    
+    .section-header-info {
+        h1 {
+            font-size: 22px;
+        }
+        
+        h3, p {
+            font-size: 16px;
+        }
+    }
+    
+    .div-rubrica button {
+        font-size: 12px;
+    }
+    
+    .botao-voltar {
+        left: 70%;
+        font-size: 18px;
+    }
+}

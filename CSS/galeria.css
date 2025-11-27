@@ -1,0 +1,1008 @@
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+    margin: 0px;  
+    overflow-x: hidden;
+}
+
+/* Responsividade Básica */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.container, .content, .main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 10px;
+}
+
+.principais-links {
+    list-style: none;
+    display: flex;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.543);
+    background-color: #0f5556;
+    margin-top: -20px;
+    margin-bottom: 0px;
+    position: fixed;
+    width: 100%; 
+    z-index: 999;
+}
+.links-li{
+    margin-top: 40px;
+    margin-left: 250px; 
+    a{
+        margin-left: 10px;
+        text-decoration: none;
+        color: white;
+        font-size: 20px;
+        font-weight: bold;
+        transition: .6s;
+    }
+    a.grupo{
+        color: tomato;
+    }
+}
+
+.links-li a:hover{
+    color: rgb(1, 45, 46);
+    border-bottom: rgb(1, 45, 46) solid 2px;
+    font-size: 23px;   
+}
+header{
+    height: 510px;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.26);
+}
+.div-principal-header{
+    display: flex;
+    justify-content: center;   
+}
+.section-header-info{
+    margin-top: 150px;
+    margin-right: 120px;
+    h3{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 25px;
+    }
+    h1{
+        color: #458788;
+        font-size: 40px;
+    }
+    a{
+        font-size: 35px;
+        color: tomato;
+        margin-left: 10px;
+    }
+    p{
+        color: rgba(0, 0, 0, 0.541);
+        font-size: 25px;
+    }
+}
+.aside-header-foto{
+    height: 510px;
+    width: 40%;
+    background-image: url(../IMAGENS/Mozambican_woman_so_pretty_-removebg-preview.png);
+    background-size: cover;
+    background-position: center;
+}
+.div-rubrica{
+    text-align: center;
+    margin-top: -10px;
+    margin-bottom: 70px;
+    
+    button{
+        width: 550px;
+        height: 50px;
+        font-size: 20px;
+        font-weight: bold;
+        background-color: white;
+        color: #458788;
+        margin-top: -40px;
+        padding: 30px;
+        padding-top: 40px;
+        padding-bottom: 50px;
+        border-radius: 50px;
+        border: solid #458788 0.5px;
+        box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.26);
+    } 
+}
+.botao-voltar{
+    font-size: 40px;
+    color: white;
+    font-weight: bold;
+    background-color: #247678;
+    position: sticky;
+    top: 480px;
+    left: 1150px;
+    transition: .6s;
+    z-index: 99;
+    cursor: pointer;
+    border: none;
+    a{
+        color: white;    
+    }
+}
+.botao-voltar:hover{
+    background-color: #24777894;
+
+}
+.slider {
+    width: 1000px;
+    height: 500px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #ccc;
+    background-image: url(../IMAGENS/sasol-festival-cultura-all-ok.jpg);
+    background-position: center;
+    background-size: cover;
+    margin-left: 150px;
+    margin-bottom: 100px;
+
+}
+.slides {
+    display: flex;
+    transition:  0.6s;
+}
+.slide {
+    min-width: 1000px; 
+    height: 500px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    section{
+        background-color: rgba(12, 12, 12, 0.482);
+        border: black solid 1px;
+        padding: 20px;
+        color: #fff;
+        height: 200px;
+        h2{
+            background-color: #ffffffee;
+            color: #0f5556;
+            padding: 5px;
+            width: 200px;
+        }
+        p{
+            font-size: 22px;
+            
+        }
+    }
+
+}
+.first-info{
+    width: 100%;
+    height: 300px;
+    background-color: rgba(99, 96, 96, 0.116);
+    text-align: justify;
+    padding: 20px;
+    p{
+        width: 800px;
+        font-size: 18px;
+        margin-left: 270px;
+        margin-top: 80px;
+
+    }
+}
+
+.album{
+    width: 700px;
+    padding: 50px;
+    margin: 10px auto;
+    overflow: hidden;
+}
+.album li{
+    list-style: none;
+    width: 200px;
+    height: 200px;
+    float: left;
+    box-shadow: 1px 1px 1px rgba(0,0,0,.4);
+    margin: 10px;
+    border: solid 5px white;
+    -webkit-transition: all 0.7s ease-in;
+}
+ul.album li{
+    width: 200px;
+    height: 200px;
+}
+.f1{
+    background: url(../IMAGENS/Macua.jpg);
+    background-position: 50% 50%; 
+    background-size: 450px 450px;
+    
+}
+.f2{
+    background: url(../IMAGENS/mulher_makonde_grupos-etnicos-de-mocambique.webp);
+    background-position: 50% 50%;
+    background-size: 450px 450px;
+}
+.f3{
+    background: url(../IMAGENS/ilha2.jpg);
+    background-position: 50% 50%; 
+    background-size: 450px 450px;
+}
+.f4{
+    background: url(../IMAGENS/sasol-festival-cultura-all-ok.jpg);
+    background-position: 50% 50%; 
+    background-size: 450px 450px;
+    
+}
+.f5{
+    background: url(../IMAGENS/450px-Tsonga_traditional_clothing_04.jpg);
+    background-position: 50% 50%; 
+    background-size: 450px 450px;
+    background-color: white;
+}
+.f6{
+    background: url(../IMAGENS/Mozambique_-_mask.jpg);
+    background-position: 50% 50%; 
+    background-size: 450px 450px;
+    background-color: white;
+}
+.album li span{
+    color: white;
+    background-color: rgba(0,0,0,.4);
+    padding: 4px;
+    font-size: 12pt;
+    line-height: 370px;
+    opacity: 0;
+    }
+    .album li:hover span{
+        opacity: 1;
+    }
+    li.f1:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    li.f2:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    li.f3:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    li.f4:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    li.f5:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    li.f6:hover{
+        background-position: 0px 0px;
+        background-size: 200px 200px;
+    }
+    .album li:hover{
+        -webkit-transform: scale(1.5);
+    }
+
+.second-info{
+    text-align: justify;
+    width: 1000px;
+    margin-left: 150px;
+
+    p{
+        font-size: 20px;
+        color: rgba(0, 0, 0, 0.658);
+    }
+}
+.div-section1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(99, 96, 96, 0.116);
+    width: 100%;
+    height: 400px;
+    color: rgba(12, 12, 12, 0.55);
+    margin-bottom: 100px;
+    
+
+    section{
+        width: 300px;
+        height: 320px;
+        margin-inline-start: 10px;
+        box-shadow: 2px 2px 2px 2px rgba(99, 96, 96, 0.116);
+        background-color: white;
+        
+    }
+}
+.section-1{
+    
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Tribo-Shona-Daily-Africa-450x300.webp);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-2{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Yaos.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-3{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Timbila.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-4{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/rongas_7018-1024x683.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.div-section2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(99, 96, 96, 0.116);
+    width: 100%;
+    height: 400px;
+    color: rgba(12, 12, 12, 0.55);
+    margin-bottom: -170px;
+    
+
+    section{
+        width: 300px;
+        height: 320px;
+        margin-inline-start: 10px;
+        box-shadow: 2px 2px 2px 2px rgba(99, 96, 96, 0.116);
+        background-color: #fff;
+        
+    }
+}
+.section-5{
+    
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Agricultura-em-Inhambane_1680x1050.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-6{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/senhoras\ pilando.jfif);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-7{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Marave-disparando-flexa-188x300.webp);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+.section-8{
+    article{
+        width: 100%;
+        height: 70%;
+        background-image: url(../IMAGENS/Tswa_7251-1024x683.jpg);
+        background-position: center;
+        background-size: cover;
+    }
+
+}
+
+footer{
+    background-color: #0f5556;
+    color: white;
+    height: 400px;
+    margin-top: 40px;
+    p{
+        text-align: center;
+        margin-top: 30px;
+        font-style: italic;
+    }
+}
+.principal-div-footer{
+    display: flex;
+    justify-content: center;
+    margin-top: 325px;
+    clear: both;
+}
+.links-etnias-footer{
+    margin-right: 30px;
+    
+    li{
+        list-style: none;
+        margin-top: 20px;
+
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        transition: .6s;
+    }
+}
+.links-etnias-footer a:hover{
+    color: bisque;
+    font-size: 20px;
+}
+.div-contacto{
+    h2{
+        margin-left: 30px;
+    }
+    li{
+        list-style: none;
+        margin-top: 20px;
+        
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        font-size: 25px;
+        font-weight: bold;
+        margin-left: 10px;
+        transition: .6s;
+    }
+}
+.div-contacto a:hover{
+    color: bisque;
+    padding: 10px;
+}
+form{
+    text-align: center;
+    margin-left: 30px;
+    button{
+        background-color: tomato;
+        padding: 10px;
+        color: white;
+        border: none;
+        font-weight: bold;
+        font-size: 20px;
+        border-radius: 10px;
+        width: 300px;
+        cursor: pointer;
+        transition: .6s;     
+    }
+    textarea{
+        border: none;
+        width: 300px;
+        height: 50px;
+        background-color: rgba(240, 255, 255, 0.719);
+        padding-left: 10px;
+        padding-top: 40px;
+        transition: .6s;
+    }
+}
+form textarea:hover{
+    width: 320px;
+    background-color: white;
+}
+form button:hover{
+    background-color: rgb(239, 47, 13);
+}
+.input{
+    border: none;
+    width: 300px;
+    height: 40px;
+    background-color: rgba(240, 255, 255, 0.719);
+    padding-left: 10px;
+    transition: .6s;
+}
+.input:hover{
+    width: 320px;
+    background-color: white;
+}
+.grupo{
+    color: tomato;
+    a{
+        color: tomato;
+    }
+}
+
+/* ========== MEDIA QUERIES PARA RESPONSIVIDADE ========== */
+
+/* Tablets (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    .links-li {
+        margin-left: 150px;
+    }
+    
+    .section-header-info {
+        margin-right: 60px;
+        margin-top: 120px;
+        
+        h1 {
+            font-size: 35px;
+        }
+        
+        p {
+            font-size: 22px;
+        }
+    }
+    
+    .div-rubrica button {
+        width: 450px;
+        font-size: 18px;
+    }
+    
+    .slider {
+        width: 90%;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        height: 400px;
+    }
+    
+    .slide {
+        min-width: 100%;
+        height: 400px;
+        
+        section {
+            height: 180px;
+            padding: 15px;
+            
+            p {
+                font-size: 20px;
+            }
+        }
+    }
+    
+    .first-info {
+        height: auto;
+        padding: 40px 20px;
+        
+        p {
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 40px;
+        }
+    }
+    
+    .album {
+        width: 90%;
+        max-width: 600px;
+        padding: 30px;
+    }
+    
+    .album li {
+        width: 180px;
+        height: 180px;
+        margin: 8px;
+    }
+    
+    .second-info {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        
+        p {
+            font-size: 18px;
+        }
+    }
+    
+    .div-section1, .div-section2 {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 40px 0;
+    }
+    
+    .div-section1 section, .div-section2 section {
+        width: 45%;
+        max-width: 280px;
+        margin: 10px;
+        height: 300px;
+    }
+    
+    .botao-voltar {
+        left: 85%;
+        font-size: 35px;
+    }
+}
+
+/* Tablets Pequenos e Celulares Grandes (576px - 768px) */
+@media screen and (max-width: 768px) {
+    .principais-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 10px 0;
+    }
+    
+    .links-li {
+        margin-left: 20px;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        
+        a {
+            font-size: 18px;
+        }
+    }
+    
+    header {
+        height: auto;
+        padding-bottom: 30px;
+    }
+    
+    .div-principal-header {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    
+    .section-header-info {
+        margin-right: 0;
+        margin-top: 100px;
+        text-align: center;
+        width: 90%;
+        
+        h1 {
+            font-size: 30px;
+        }
+        
+        h3, p {
+            font-size: 20px;
+        }
+    }
+    
+    .aside-header-foto {
+        width: 100%;
+        height: 300px;
+        margin-top: 80px;
+    }
+    
+    .div-rubrica button {
+        width: 90%;
+        max-width: 350px;
+        font-size: 16px;
+        padding: 20px;
+        padding-top: 30px;
+        padding-bottom: 40px;
+    }
+    
+    .slider {
+        height: 350px;
+    }
+    
+    .slide {
+        height: 350px;
+        
+        section {
+            height: 160px;
+            padding: 12px;
+            
+            h2 {
+                width: 180px;
+                font-size: 18px;
+            }
+            
+            p {
+                font-size: 18px;
+            }
+        }
+    }
+    
+    .album {
+        width: 95%;
+        padding: 20px;
+    }
+    
+    .album li {
+        width: 45%;
+        max-width: 160px;
+        height: 160px;
+        margin: 2%;
+        float: none;
+        display: inline-block;
+    }
+    
+    .album li:hover {
+        transform: scale(1.3);
+        -webkit-transform: scale(1.3);
+    }
+    
+    .div-section1, .div-section2 {
+        flex-direction: column;
+        height: auto;
+        padding: 30px 0;
+    }
+    
+    .div-section1 section, .div-section2 section {
+        width: 90%;
+        max-width: 300px;
+        margin: 15px auto;
+        height: 280px;
+    }
+    
+    .botao-voltar {
+        left: 80%;
+        font-size: 30px;
+        top: 400px;
+    }
+    
+    footer {
+        height: auto;
+        padding: 30px 0;
+    }
+    
+    .principal-div-footer {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 50px;
+    }
+    
+    .links-etnias-footer, .div-contacto {
+        margin-right: 0;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+    
+    .div-contacto h2 {
+        margin-left: 0;
+    }
+    
+    form {
+        margin-left: 0;
+    }
+}
+
+/* Celulares (até 576px) */
+@media screen and (max-width: 576px) {
+    .links-li {
+        margin-left: 10px;
+        margin-right: 10px;
+        
+        a {
+            font-size: 16px;
+            margin-left: 5px;
+        }
+    }
+    
+    .section-header-info {
+        margin-top: 80px;
+        
+        h1 {
+            font-size: 25px;
+        }
+        
+        h3, p {
+            font-size: 18px;
+        }
+        
+        a {
+            font-size: 25px;
+        }
+    }
+    
+    .aside-header-foto {
+        height: 250px;
+    }
+    
+    .div-rubrica button {
+        font-size: 14px;
+        height: 40px;
+        padding: 15px;
+        padding-top: 25px;
+        padding-bottom: 35px;
+    }
+    
+    .slider {
+        height: 250px;
+        margin-bottom: 60px;
+    }
+    
+    .slide {
+        height: 250px;
+        
+        section {
+            height: 120px;
+            padding: 10px;
+            
+            h2 {
+                width: 150px;
+                font-size: 16px;
+                padding: 3px;
+            }
+            
+            p {
+                font-size: 14px;
+            }
+        }
+    }
+    
+    .first-info {
+        padding: 30px 15px;
+        
+        p {
+            font-size: 16px;
+            margin-top: 20px;
+        }
+    }
+    
+    .album {
+        padding: 15px;
+    }
+    
+    .album li {
+        width: 45%;
+        max-width: 140px;
+        height: 140px;
+        margin: 2%;
+    }
+    
+    .album li span {
+        font-size: 10pt;
+        line-height: 280px;
+    }
+    
+    .second-info p {
+        font-size: 16px;
+    }
+    
+    .div-section1 section, .div-section2 section {
+        height: 250px;
+    }
+    
+    .botao-voltar {
+        left: 75%;
+        font-size: 25px;
+        top: 350px;
+        padding: 10px 15px;
+    }
+    
+    footer {
+        padding: 20px 0;
+    }
+    
+    .div-contacto a {
+        font-size: 20px;
+    }
+    
+    form button, .input, textarea {
+        width: 90%;
+        max-width: 280px;
+        font-size: 16px;
+    }
+    
+    form textarea:hover, .input:hover {
+        width: 95%;
+        max-width: 300px;
+    }
+}
+
+/* Ajustes para telas muito pequenas (até 360px) */
+@media screen and (max-width: 360px) {
+    .links-li a {
+        font-size: 14px;
+    }
+    
+    .section-header-info {
+        h1 {
+            font-size: 22px;
+        }
+        
+        h3, p {
+            font-size: 16px;
+        }
+    }
+    
+    .div-rubrica button {
+        font-size: 12px;
+    }
+    
+    .slider {
+        height: 200px;
+    }
+    
+    .slide {
+        height: 200px;
+        
+        section {
+            height: 100px;
+            padding: 8px;
+            
+            h2 {
+                width: 130px;
+                font-size: 14px;
+            }
+            
+            p {
+                font-size: 12px;
+            }
+        }
+    }
+    
+    .album li {
+        width: 90%;
+        max-width: 150px;
+        height: 150px;
+        margin: 10px auto;
+        float: none;
+        display: block;
+    }
+    
+    .album li:hover {
+        transform: scale(1.2);
+        -webkit-transform: scale(1.2);
+    }
+    
+    .botao-voltar {
+        left: 70%;
+        font-size: 20px;
+        top: 300px;
+    }
+}
+
+/* Melhorias para acessibilidade em mobile */
+@media screen and (max-width: 768px) {
+    /* Garantir que elementos sejam tocáveis */
+    .links-li a, 
+    .div-rubrica button,
+    .album li,
+    form button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+    
+    /* Melhorar experiência touch no álbum */
+    .album li {
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+    }
+    
+    /* Ajustar transições para mobile */
+    .album li {
+        transition: transform 0.3s ease;
+    }
+}
+
+/* Prevenir zoom em inputs em iOS */
+@media screen and (max-width: 768px) {
+    input, select, textarea {
+        font-size: 16px;
+    }
+}
+
+/* Orientação landscape em celulares */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+    header {
+        height: auto;
+        min-height: 300px;
+    }
+    
+    .section-header-info {
+        margin-top: 60px;
+    }
+    
+    .aside-header-foto {
+        height: 200px;
+    }
+    
+    .slider {
+        height: 200px;
+    }
+    
+    .slide {
+        height: 200px;
+    }
+    
+    .botao-voltar {
+        top: 250px;
+    }
+}
